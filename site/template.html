@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} · Tài liệu tích hợp SSO</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pygments.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.classList.add(t)}catch(e){}</script>
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" aria-label="Mở menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+  <a class="brand" href="index.html"><span class="logo">SSO</span> Tài liệu tích hợp</a>
+  <div class="spacer"></div>
+  <button class="icon-btn" id="themeBtn" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện">◐</button>
+  <button class="icon-btn" onclick="window.print()" title="In / lưu PDF" aria-label="In">⎙</button>
+</header>
+<div class="layout{{toc_class}}">
+  <nav class="sidebar">{{nav}}</nav>
+  <main class="content">{{content}}</main>
+  <aside class="toc">{{toc}}</aside>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
